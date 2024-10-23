@@ -41,7 +41,7 @@ architecture-beta
 
 
 # The Organisation Instance
-This is a brief overview of the Organisation Instance:
+This is a brief overview of the Organisation Instance. The Shared Bucket in this instance matches up with the Shared Bucket in the LA/Hub Instance and represents the link between the different systems.
 ```mermaid
 architecture-beta
     group aws_org(cloud)[Organisation AWS Account]
