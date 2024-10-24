@@ -7,6 +7,8 @@ The general idea of the platform is as follows:
 flowchart LR
 codeserver@{ shape: processes, label: "Code Server" }
 org-codeserver@{ shape: processes, label: "Org Code Server" }
+frontend@{ shape: lean-l, label: "Frontend (Upload Data)" }
+hub-frontend@{ shape: lean-l, label: "Hub Frontend (download Data)" }
 
 subgraph hub
 frontend-->codeserver
